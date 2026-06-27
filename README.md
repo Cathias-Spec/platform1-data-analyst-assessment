@@ -1,3 +1,4 @@
+
 # Platform1 Camera Monitoring - Data Analyst Technical Task
 
 ## Overview
@@ -169,3 +170,7 @@ If this were a production solution, I would additionally:
 ## Outcome
 
 The final solution transforms an unstructured operational spreadsheet into a clean relational database that supports reliable reporting and future analytics while reducing redundancy and improving data quality.
+=======
+# platform1-data-analyst-assessment
+Technical assessment demonstrating database design, SQL analysis, and Python ETL for camera monitoring data.
+>>>>>>> 45b63d92d4a747358ff329acf54d6a4dac18fc4c
